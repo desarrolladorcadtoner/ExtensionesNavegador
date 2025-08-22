@@ -20,7 +20,7 @@ The designs were created to the following widths:
 - **Neutral 300**: `hsl(0, 0%, 78%)`
 - **Neutral 200**: `hsl(217, 61%, 90%)`
 - **Neutral 100**: `hsl(0, 0%, 93%)`
-- **Neutral 0**: `hsl(200, 60%, 99%)`
+- **Neutral 0**: 
 
 ### Red
 
@@ -30,7 +30,7 @@ The designs were created to the following widths:
 
 ### Gradient
 
-- **Light Gradient**: `linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%)`
+- **Light Gradient**: `linear-gradient(180deg, #ebf2fcff 0%, #EEF8F9 100%)`
 - **Dark Gradient**: `linear-gradient(180deg, #040918 0%, #091540 100%)`
 
 ## Typography
